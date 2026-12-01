@@ -1,6 +1,6 @@
 {
   "name": "smarttrainer-muscle-explorer",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "fetch:model": "node scripts/fetch-model.mjs",
-    "setup": "node scripts/fetch-model.mjs"
+    "setup": "node scripts/fetch-exercises.mjs && node scripts/setup-model.mjs",
+    "fetch:exercises": "node scripts/fetch-exercises.mjs"
   },
   "dependencies": {
     "three": "0.170.0"
